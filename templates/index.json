@@ -1,0 +1,156 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_wgzAbL": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_APKj93": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Mask_group.webp",
+            "image_overlay_opacity": 0,
+            "heading": "Enjoy your daily life Smart way...",
+            "heading_size": "h1",
+            "subheading": "Smartwatches provide quick access to notifications, calls, messages, and  apps right on your wrist, reducing the constantly check your phone.",
+            "button_label": "Pre-Order",
+            "link": "shopify://collections",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-left",
+            "text_alignment": "left",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-4"
+          }
+        },
+        "slide_KKVmkE": {
+          "type": "slide",
+          "settings": {
+            "image_overlay_opacity": 0,
+            "heading": "Image slide",
+            "heading_size": "h1",
+            "subheading": "Tell your brand's story through images",
+            "button_label": "Button label",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_APKj93",
+        "slide_KKVmkE"
+      ],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "collection_list_ibiRFd": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_NgtNiW": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "home-appliances"
+          }
+        },
+        "featured_collection_UDqLYb": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "pc-laptop"
+          }
+        },
+        "featured_collection_KBTryg": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "kitchen-appliances"
+          }
+        },
+        "featured_collection_D4id6f": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "phone-tablet"
+          }
+        },
+        "featured_collection_G38fj3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "accessories"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_NgtNiW",
+        "featured_collection_UDqLYb",
+        "featured_collection_KBTryg",
+        "featured_collection_D4id6f",
+        "featured_collection_G38fj3"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "Collections",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 5,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "all",
+        "products_to_show": 8,
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "slideshow_wgzAbL",
+    "collection_list_ibiRFd",
+    "featured_collection"
+  ]
+}
