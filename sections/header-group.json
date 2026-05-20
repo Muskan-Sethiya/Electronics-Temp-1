@@ -39,20 +39,40 @@
     "header": {
       "type": "header",
       "blocks": {
-        "mega_menu_EPM7qE": {
+        "mega_menu_azRCJJ": {
           "type": "mega-menu",
           "settings": {
-            "ctm_menu_name": "Shop"
+            "ctm_menu_name": "Shop",
+            "ctm_mega_menu_image_1": "shopify://shop_images/Rectangle_399_59c9e30f-e586-4a74-97fe-a5c1b6838064.webp",
+            "ctm_image_title_1": "Speaker",
+            "ctm_image_url_1": "shopify://products/zackpot-speaker",
+            "ctm_mega_menu_image_2": "shopify://shop_images/Rectangle_398.webp",
+            "ctm_image_title_2": "PC & Laptop",
+            "ctm_image_url_2": "shopify://collections/pc-laptop"
+          }
+        },
+        "mega_menu_r7Yqfd": {
+          "type": "mega-menu",
+          "settings": {
+            "ctm_menu_name": "Products",
+            "ctm_mega_menu_image_1": "shopify://shop_images/Rectangle_396_05863099-dbe6-4e5c-96ed-cd4af7577fad.webp",
+            "ctm_image_title_1": "Accessories",
+            "ctm_image_url_1": "shopify://collections/accessories",
+            "ctm_mega_menu_image_2": "shopify://shop_images/Rectangle_395_8929381f-ca7c-4a19-99c2-1e4559ba3971.webp",
+            "ctm_image_title_2": "Home Appliances",
+            "ctm_image_url_2": "shopify://collections/home-appliances"
           }
         }
       },
       "block_order": [
-        "mega_menu_EPM7qE"
+        "mega_menu_azRCJJ",
+        "mega_menu_r7Yqfd"
       ],
       "settings": {
         "logo_position": "middle-center",
         "mobile_logo_position": "center",
         "menu": "custom-main-menu",
+        "ctm_menus_color": "",
         "menu_type_desktop": "dropdown",
         "sticky_header_type": "always",
         "show_line_separator": false,
